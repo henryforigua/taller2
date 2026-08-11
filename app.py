@@ -22,6 +22,20 @@ app.config.suppress_callback_exceptions = True
 # Load data from csv
 def load_data():
     # To do: Completar la función 
+     # To do: Completar la función
+     #cambios
+    df = pd.read_csv(r'C:\taller2\datos_energia.csv')
+    
+    # 2. Convertir la columna de fecha a formato datetime usando la función de Pandas
+    # Nota: Asegúrate de reemplazar 'nombre_columna_fecha' por el nombre real de la columna de tiempo en tu CSV 
+    # (revisando tu código comentado, es probable que se llame 'local_timestamp')
+    df['time'] = pd.to_datetime(df['time'])
+    
+    # 3. Asignar la columna de fecha como el índice del DataFrame
+    df = df.set_index('time')
+    
+    # 4. Retornar el dataframe
+    return df 
     
 
 # Cargar datos
