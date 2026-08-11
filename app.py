@@ -24,6 +24,7 @@ def load_data():
     # To do: Completar la función 
      # To do: Completar la función
      #cambios
+     #cambio2
     df = pd.read_csv(r'C:\taller2\datos_energia.csv')
     
     # 2. Convertir la columna de fecha a formato datetime usando la función de Pandas
