@@ -21,16 +21,9 @@ app.config.suppress_callback_exceptions = True
 
 # Load data from csv
 def load_data():
-    # To do: Completar la función 
-     # To do: Completar la función
-     #cambios
-     #cambio2
-     #cambio 3
     df = pd.read_csv(r'C:\taller2\datos_energia.csv')
     
     # 2. Convertir la columna de fecha a formato datetime usando la función de Pandas
-    # Nota: Asegúrate de reemplazar 'nombre_columna_fecha' por el nombre real de la columna de tiempo en tu CSV 
-    # (revisando tu código comentado, es probable que se llame 'local_timestamp')
     df['time'] = pd.to_datetime(df['time'])
     
     # 3. Asignar la columna de fecha como el índice del DataFrame
@@ -93,7 +86,6 @@ def plot_series(data, initial_date, proy):
             x=1
         ),
         yaxis_title='Demanda total [MW]',
-        #title='Continuous, variable value error bars',
         hovermode="x"
     )
     #fig = px.line(data2, x='local_timestamp', y="Demanda total [MW]", markers=True, labels={"local_timestamp": "Fecha"})
